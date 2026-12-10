@@ -1,5 +1,5 @@
 # insta-assets
-인스타그램 vividvivace 게시용 이미지와 영상. 자동 게시 스크립트가 raw 주소로 올린다.
+인스타그램 게시용 이미지와 영상. 자동 게시 스크립트가 raw 주소로 올린다.
 
 ## 폴더 구조
 - `essay/YYMMDD_<스레드ID>/` 에세이 캐러셀 (원문: 스레드 dolceconbrio)
