@@ -2,11 +2,12 @@
 
 인스타그램 [@vividvivace](https://www.instagram.com/vividvivace/) 연재 '그림 읽어주는 남자'의 게시 기록입니다. 매일 20:00 KST 게시, 화·목·토는 릴스 함께, 일요일은 비교 특집.
 
-- 마지막 갱신: 2026-12-21 16:53 KST
-- 총 49회, 릴스 18편
+- 마지막 갱신: 2026-12-21 20:03 KST
+- 총 50회, 릴스 18편
 
 | No. | 날짜 | 작품 | 소장처 | 게시물 | 릴스 | 이미지 |
 |---|---|---|---|---|---|---|
+| 50 | 2026-12-21 | 장오노레 프라고나르, 〈의상을 입은 남자의 초상〉(1767~68년경) | 시카고 미술관 | [보기](https://www.instagram.com/p/DhNU0tjjzuZ/) |  | [폴더](art/No.50) |
 | 49 | 2026-12-20 | 사이먼스 〈겨울 햇빛〉 vs 하규 〈눈 오는 밤 대규를 찾아가다〉 | 시카고 미술관 | [보기](https://www.instagram.com/p/DhKv6IOj4gk/) |  | [폴더](art/No.49) |
 | 48 | 2026-12-19 | 앙리 마티스, 〈제라늄이 있는 정물〉(1906) | 시카고 미술관 | [보기](https://www.instagram.com/p/DhILKuwkvsx/) | [보기](https://www.instagram.com/reel/DhILb2SioDV/) | [폴더](art/No.48) |
 | 47 | 2026-12-18 | 존 헨리 트와치먼, 〈얼음에 갇힌(Icebound)〉(1889년경) | 시카고 미술관 | [보기](https://www.instagram.com/p/DhFmhaSEhqi/) |  | [폴더](art/No.47) |
