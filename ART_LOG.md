@@ -2,11 +2,12 @@
 
 인스타그램 [@vividvivace](https://www.instagram.com/vividvivace/) 연재 '그림 읽어주는 남자'의 게시 기록입니다. 매일 20:00 KST 게시, 화·목·토는 릴스 함께, 일요일은 비교 특집.
 
-- 마지막 갱신: 2026-12-23 20:03 KST
-- 총 52회, 릴스 19편
+- 마지막 갱신: 2026-12-24 20:16 KST
+- 총 53회, 릴스 20편
 
 | No. | 날짜 | 작품 | 소장처 | 게시물 | 릴스 | 이미지 |
 |---|---|---|---|---|---|---|
+| 53 | 2026-12-24 | 프라 바르톨롬메오, 〈그리스도의 탄생〉(1504~07) | 시카고 미술관 | [보기](https://www.instagram.com/p/DhVDG0-D8Gt/) | [보기](https://www.instagram.com/reel/DhVEm_lSKTK/) | [폴더](art/No.53) |
 | 52 | 2026-12-23 | 산드로 보티첼리, 〈성모자와 두 천사〉(1485~95년경) | 시카고 미술관 | [보기](https://www.instagram.com/p/DhSefFwDzPN/) |  | [폴더](art/No.52) |
 | 51 | 2026-12-22 | 윈슬로 호머, 〈크로케 장면〉(1866) | 시카고 미술관 | [보기](https://www.instagram.com/p/DhP5sQ0Fh9p/) | [보기](https://www.instagram.com/reel/DhP7Li5zpY_/) | [폴더](art/No.51) |
 | 50 | 2026-12-21 | 장오노레 프라고나르, 〈의상을 입은 남자의 초상〉(1767~68년경) | 시카고 미술관 | [보기](https://www.instagram.com/p/DhNU0tjjzuZ/) |  | [폴더](art/No.50) |
