@@ -2,11 +2,12 @@
 
 인스타그램 [@vividvivace](https://www.instagram.com/vividvivace/) 연재 '그림 읽어주는 남자'의 게시 기록입니다. 매일 20:00 KST 게시, 화·목·토는 릴스 함께, 일요일은 비교 특집.
 
-- 마지막 갱신: 2026-12-26 20:07 KST
-- 총 55회, 릴스 21편
+- 마지막 갱신: 2026-12-27 20:02 KST
+- 총 56회, 릴스 21편
 
 | No. | 날짜 | 작품 | 소장처 | 게시물 | 릴스 | 이미지 |
 |---|---|---|---|---|---|---|
+| 56 | 2026-12-27 | 한스 멤링 〈성모자〉 vs 코레조 〈어린 세례자 요한과 성모자〉 | 시카고 미술관 | [보기](https://www.instagram.com/p/DhcxkIej8vQ/) |  | [폴더](art/No.56) |
 | 55 | 2026-12-26 | 클로드 모네, 〈푸르빌의 절벽 산책〉(1882) | 시카고 미술관 | [보기](https://www.instagram.com/p/DhaM74Mj9ur/) | [보기](https://www.instagram.com/reel/DhaNUBLgK5e/) | [폴더](art/No.55) |
 | 54 | 2026-12-25 | 알프레드 시슬레, 〈마를리의 물 마시는 곳〉(1875) | 시카고 미술관 | [보기](https://www.instagram.com/p/DhXoDuQHWKo/) |  | [폴더](art/No.54) |
 | 53 | 2026-12-24 | 프라 바르톨롬메오, 〈그리스도의 탄생〉(1504~07) | 시카고 미술관 | [보기](https://www.instagram.com/p/DhVDG0-D8Gt/) | [보기](https://www.instagram.com/reel/DhVEm_lSKTK/) | [폴더](art/No.53) |
