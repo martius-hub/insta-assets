@@ -2,11 +2,12 @@
 
 인스타그램 [@vividvivace](https://www.instagram.com/vividvivace/) 연재 '그림 읽어주는 남자'의 게시 기록입니다. 매일 20:00 KST 게시, 화·목·토는 릴스 함께, 일요일은 비교 특집.
 
-- 마지막 갱신: 2026-12-30 20:03 KST
-- 총 59회, 릴스 22편
+- 마지막 갱신: 2026-12-31 20:18 KST
+- 총 60회, 릴스 23편
 
 | No. | 날짜 | 작품 | 소장처 | 게시물 | 릴스 | 이미지 |
 |---|---|---|---|---|---|---|
+| 60 | 2026-12-31 | 악셀리 갈렌칼렐라, 〈아드 아스트라〉(1894~96) | 시카고 미술관 | [보기](https://www.instagram.com/p/DhnE4guDzRl/) | [보기](https://www.instagram.com/reel/DhnGdj-voTi/) | [폴더](art/No.60) |
 | 59 | 2026-12-30 | 주세페 데 리베라, 〈참회하는 성 베드로〉(1630년경) | 시카고 미술관 | [보기](https://www.instagram.com/p/Dhkf-GFD7cu/) |  | [폴더](art/No.59) |
 | 58 | 2026-12-29 | 모딜리아니, 〈마담 퐁파두르〉(1915) | 시카고 미술관 | [보기](https://www.instagram.com/p/Dhh7P3ED1sn/) | [보기](https://www.instagram.com/reel/Dhh7hteP4f-/) | [폴더](art/No.58) |
 | 57 | 2026-12-28 | 아르놀트 뵈클린, 〈바다에서〉(1883) | 시카고 미술관 | [보기](https://www.instagram.com/p/DhfWVzbjzkp/) |  | [폴더](art/No.57) |
