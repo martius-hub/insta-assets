@@ -2,11 +2,12 @@
 
 인스타그램 [@vividvivace](https://www.instagram.com/vividvivace/) 연재 '그림 읽어주는 남자'의 게시 기록입니다. 매일 20:00 KST 게시, 화·목·토는 릴스 함께, 일요일은 비교 특집.
 
-- 마지막 갱신: 2027-01-01 20:03 KST
-- 총 61회, 릴스 23편
+- 마지막 갱신: 2027-01-02 20:17 KST
+- 총 62회, 릴스 24편
 
 | No. | 날짜 | 작품 | 소장처 | 게시물 | 릴스 | 이미지 |
 |---|---|---|---|---|---|---|
+| 62 | 2027-01-02 | 장 시메옹 샤르댕, 〈흰 식탁보〉(1731~32년경) | 시카고 미술관 | [보기](https://www.instagram.com/p/DhsOWmSD5L4/) | [보기](https://www.instagram.com/reel/DhsP1PqKw50/) | [폴더](art/No.62) |
 | 61 | 2027-01-01 | 쥘 브르통, 〈종달새의 노래〉(1884) | 시카고 미술관 | [보기](https://www.instagram.com/p/DhpprO_D_mv/) |  | [폴더](art/No.61) |
 | 60 | 2026-12-31 | 악셀리 갈렌칼렐라, 〈아드 아스트라〉(1894~96) | 시카고 미술관 | [보기](https://www.instagram.com/p/DhnE4guDzRl/) | [보기](https://www.instagram.com/reel/DhnGdj-voTi/) | [폴더](art/No.60) |
 | 59 | 2026-12-30 | 주세페 데 리베라, 〈참회하는 성 베드로〉(1630년경) | 시카고 미술관 | [보기](https://www.instagram.com/p/Dhkf-GFD7cu/) |  | [폴더](art/No.59) |
